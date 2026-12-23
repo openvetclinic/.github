@@ -16,6 +16,6 @@ The focus is a single clinic. Broader workflows for multi-location groups are de
 
 ## Try it or contribute
 
-- Follow the [local demo instructions](https://github.com/openvetclinic/openvetclinic#try-the-demo) to try the workflows with fictional clinic data. The demo is not for production use.
+- Try the workflows with fictional clinic data in the [live demo](https://demo.openvetclinic.com/) or follow the [local demo instructions](https://github.com/openvetclinic/openvetclinic#try-the-demo). The demo is not for production use.
 - Browse the [getting-started guide](https://github.com/openvetclinic/openvetclinic/blob/main/docs/wiki/Getting-Started.md) to learn the workspace.
 - Before proposing a change, check the requirements and progress tracker above, then follow the [test instructions](https://github.com/openvetclinic/openvetclinic#tests) to verify your changes.
